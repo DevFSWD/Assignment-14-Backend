@@ -12,7 +12,7 @@ app.use(express.json());
 connectDB();
 
 app.use('/api/auth', require('./routes/auth'));
-app.use('/api/customers', require('./routes/customers'));
+app.use('/api/Customers', require('./routes/Customers'));
 
 app.listen(port, () => {
   console.log(`🚀 Server running on http://localhost:${port}`);
